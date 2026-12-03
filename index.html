@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Premchand · Developer</title>
-<meta name="description" content="Premchand — full-stack developer building AI agents, web apps and IoT systems with Node.js, TypeScript and React.">
+<title>Premchand · React &amp; React Native Developer</title>
+<meta name="description" content="Premchand K — React JS and React Native developer and team lead with 6+ years building web and mobile apps, IoT device connectivity and AI agents.">
 <meta name="theme-color" content="#07080b">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -267,6 +267,18 @@
   /* ---------- client work ---------- */
   .client { min-height: 220px; }
   .client h3 { margin-top: 20px; font-size: 21px; }
+  .client .repo { margin-top: 4px; }
+
+  /* ---------- experience ---------- */
+  .exp-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .exp { padding: 26px; }
+  .exp h3 { font-size: 20px; margin-top: 18px; }
+  .exp p { font-size: 14.5px; }
+  .role-tag {
+    font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase;
+    color: var(--a1); border: 1px solid rgba(126, 224, 181, .3); background: rgba(126, 224, 181, .06);
+    padding: 4px 10px; border-radius: 999px; align-self: flex-start;
+  }
 
   /* ---------- marquee ---------- */
   .marquee {
@@ -335,7 +347,7 @@
   /* ---------- responsive ---------- */
   @media (max-width: 900px) {
     .featured { grid-template-columns: 1fr; }
-    .skills, .integ-grid { grid-template-columns: repeat(2, 1fr); }
+    .skills, .integ-grid, .exp-grid { grid-template-columns: repeat(2, 1fr); }
     .about { grid-template-columns: 1fr; gap: 24px; }
   }
   @media (max-width: 680px) {
@@ -344,7 +356,7 @@
     .nav-inner { padding-left: 16px; }
     .stats { grid-template-columns: repeat(2, 1fr); }
     .span-3 { grid-column: span 6; }
-    .skills, .integ-grid { grid-template-columns: 1fr; }
+    .skills, .integ-grid, .exp-grid { grid-template-columns: 1fr; }
     .integ:first-child { grid-column: auto; }
     .card, .featured { padding: 22px; }
     section { padding-top: 88px; }
@@ -372,7 +384,8 @@
     <a href="#top" class="logo">prem<b>.dev</b></a>
     <ul class="nav-links" id="navLinks">
       <li class="nav-pill" id="navPill" aria-hidden="true"></li>
-      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li class="hide-sm"><a href="#projects">Projects</a></li>
       <li class="hide-sm"><a href="#client-work">Client work</a></li>
       <li class="hide-sm"><a href="#integrations">Integrations</a></li>
       <li><a href="#skills">Skills</a></li>
@@ -386,15 +399,16 @@
     <div class="aurora"><span></span><span></span><span></span></div>
     <div class="grid-bg"></div>
     <div class="wrap">
-      <div class="badge fade-up"><span class="dot"></span>Available for freelance &amp; full-time</div>
+      <div class="badge fade-up"><span class="dot"></span>6+ years · Team Lead · Bangalore, India</div>
       <h1>
         <span class="line"><span>Premchand.</span></span>
         <span class="line"><span>I build things <span class="grad-text">that run.</span></span></span>
       </h1>
       <div class="role fade-up" style="animation-delay:.45s">&gt; <span class="typed" id="typed"></span><span class="caret"></span></div>
-      <p class="lede fade-up" style="animation-delay:.55s">Full-stack and mobile developer working in Node.js, TypeScript, React and React Native — from IoT apps that talk to hardware over BLE, Wi-Fi and USB, to business websites and AI agents that plan, call tools and ship real output.</p>
+      <p class="lede fade-up" style="animation-delay:.55s">React JS and React Native developer and team lead with 6+ years shipping web and mobile apps for Android, iOS and the browser — from IoT apps that talk to hardware over Bluetooth, Wi-Fi and serial, to business websites, Node.js backends and AI agents that plan, call tools and ship real output.</p>
       <div class="cta fade-up" style="animation-delay:.65s">
-        <a class="btn primary magnetic" href="#projects">See my work <span class="arr">→</span></a>
+        <a class="btn primary magnetic" href="#experience">See my work <span class="arr">→</span></a>
+        <a class="btn magnetic" href="mailto:kodamanchillipremchand@gmail.com">Email me <span class="arr">↗</span></a>
         <a class="btn magnetic" href="https://github.com/prem-trd" target="_blank" rel="noopener">GitHub <span class="arr">↗</span></a>
       </div>
     </div>
@@ -403,14 +417,57 @@
 
   <div class="wrap">
     <div class="stats reveal">
-      <div class="stat"><div class="num" data-count="3">0</div><div class="lbl">AI &amp; web products</div></div>
-      <div class="stat"><div class="num" data-count="4">0</div><div class="lbl">Client builds</div></div>
+      <div class="stat"><div class="num" data-count="6" data-suffix="+">0</div><div class="lbl">Years of experience</div></div>
+      <div class="stat"><div class="num" data-count="6">0</div><div class="lbl">Web &amp; mobile products shipped</div></div>
+      <div class="stat"><div class="num" data-count="4">0</div><div class="lbl">Freelance builds</div></div>
       <div class="stat"><div class="num" data-count="25" data-suffix="+">0</div><div class="lbl">Browser file tools</div></div>
-      <div class="stat"><div class="num" data-count="7">0</div><div class="lbl">Levels of agent training</div></div>
     </div>
 
+    <section id="experience">
+      <div class="eyebrow reveal">01 — EXPERIENCE</div>
+      <h2 class="reveal">Products I've <span class="soft">led and shipped.</span></h2>
+      <div class="exp-grid">
+        <div class="card exp reveal tilt">
+          <span class="role-tag">Team Lead · Web</span>
+          <h3>Cemindia IoT Website</h3>
+          <p>Led end-to-end development — planning, task assignment and the complex features. Responsive React UI with REST APIs for real-time IoT data.</p>
+          <div class="stack"><span>React JS</span><span>Bootstrap</span><span>REST APIs</span></div>
+        </div>
+        <div class="card exp reveal tilt">
+          <span class="role-tag">Team Lead · Web</span>
+          <h3>TMTL Tractor &amp; Genset Website</h3>
+          <p>Led the team building a tractor and genset monitoring site with live data updates and Single Sign-On.</p>
+          <div class="stack"><span>React JS</span><span>Bootstrap</span><span>SSO</span><span>REST APIs</span></div>
+        </div>
+        <div class="card exp reveal tilt">
+          <span class="role-tag">Team Lead · Web</span>
+          <h3>TMTL Engine Website</h3>
+          <p>Engine platform with SSO and serial communication to connect directly to devices from the browser.</p>
+          <div class="stack"><span>React JS</span><span>SSO</span><span>Serial</span><span>REST APIs</span></div>
+        </div>
+        <div class="card exp reveal tilt">
+          <span class="role-tag">Team Lead · Mobile</span>
+          <h3>TMTL Tractor/Genset App</h3>
+          <p>Android and iOS app that talks to tractors and gensets over Wi-Fi, with SSO and a consistent UI across devices.</p>
+          <div class="stack"><span>React Native</span><span>Wi-Fi</span><span>SSO</span></div>
+        </div>
+        <div class="card exp reveal tilt">
+          <span class="role-tag">Mobile Developer</span>
+          <h3>PsLoved Mobile App</h3>
+          <p>Shopping app with a clean mobile UI, API-driven data and a secure payment gateway for in-app purchases.</p>
+          <div class="stack"><span>React Native</span><span>Payments</span><span>REST APIs</span></div>
+        </div>
+        <div class="card exp reveal tilt">
+          <span class="role-tag">Frontend Developer</span>
+          <h3>Aira Tracker Website</h3>
+          <p>Tracking dashboard with Google Maps — live locations, dynamic markers and real-time position updates.</p>
+          <div class="stack"><span>React JS</span><span>Google Maps</span><span>REST APIs</span></div>
+        </div>
+      </div>
+    </section>
+
     <section id="projects">
-      <div class="eyebrow reveal">01 — SELECTED WORK</div>
+      <div class="eyebrow reveal">02 — PERSONAL PROJECTS</div>
       <h2 class="reveal">Projects <span class="soft">I've built.</span></h2>
 
       <div class="bento">
@@ -443,13 +500,13 @@
           <div class="stack"><span>JavaScript</span><span>Node</span><span>Ollama</span><span>RAG</span><span>Evals</span></div>
         </a>
 
-        <a class="card span-3 reveal tilt" href="https://github.com/prem-trd/file-converter" target="_blank" rel="noopener">
+        <a class="card span-3 reveal tilt" href="https://smartconverter.in/" target="_blank" rel="noopener">
           <div class="card-head">
             <div class="icon"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 14h6M12 11v6"/></svg></div>
             <span class="go">→</span>
           </div>
-          <h3>File Converter</h3>
-          <div class="repo">prem-trd/file-converter</div>
+          <h3>Smart PDF/Image Converter</h3>
+          <div class="repo">smartconverter.in · live</div>
           <p>A web toolkit with 25 PDF and image tools: merge, split, compress, sign, watermark and reorder PDFs; convert Word, Excel, PowerPoint and HTML; and crop, resize and edit photos, mostly in the browser.</p>
           <div class="stack"><span>React 19</span><span>Vite</span><span>pdf-lib</span><span>Konva</span><span>Firebase</span></div>
         </a>
@@ -457,34 +514,46 @@
     </section>
 
     <section id="client-work">
-      <div class="eyebrow reveal">02 — CLIENT WORK</div>
+      <div class="eyebrow reveal">03 — FREELANCE</div>
       <h2 class="reveal">Built for <span class="soft">real businesses.</span></h2>
       <div class="bento">
-        <div class="card client span-3 reveal tilt">
-          <div class="icon"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><circle cx="17" cy="9.5" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M15 15.2c.6-.2 1.3-.2 2-.2 2.8 0 4 1.8 4 5"/></svg></div>
-          <h3>Association Platform</h3>
-          <p>Website and member management for an association.</p>
-        </div>
-        <div class="card client span-3 reveal tilt">
-          <div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
-          <h3>Company Website</h3>
-          <p>Corporate website: design, build and deployment.</p>
-        </div>
+        <a class="card client span-3 reveal tilt" href="https://aipscstewa.netlify.app/" target="_blank" rel="noopener">
+          <div class="card-head">
+            <div class="icon"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><circle cx="17" cy="9.5" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M15 15.2c.6-.2 1.3-.2 2-.2 2.8 0 4 1.8 4 5"/></svg></div>
+            <span class="go">→</span>
+          </div>
+          <h3>Welfare Maintenance App</h3>
+          <div class="repo">aipscstewa.netlify.app</div>
+          <p>Web app that runs an association's welfare and maintenance work, with a responsive UI and guided workflows.</p>
+        </a>
+        <a class="card client span-3 reveal tilt" href="https://trivyoma-technologies.netlify.app/" target="_blank" rel="noopener">
+          <div class="card-head">
+            <div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+            <span class="go">→</span>
+          </div>
+          <h3>Trivyoma Technologies</h3>
+          <div class="repo">trivyoma-technologies.netlify.app</div>
+          <p>Responsive company website with modern UI components and well-structured company content.</p>
+        </a>
         <div class="card client span-3 reveal tilt">
           <div class="icon"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="10" cy="20" r="1.2"/><circle cx="17" cy="20" r="1.2"/></svg></div>
           <h3>E-commerce Store</h3>
           <p>Online store with catalogue, cart and checkout.</p>
         </div>
-        <div class="card client span-3 reveal tilt">
-          <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 21h16"/><path d="M5 21v-6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v6"/><path d="M5 16.5c1.2 1 2.3 1 3.5 0s2.3-1 3.5 0 2.3 1 3.5 0 2.3-1 3.5 0"/><path d="M12 13V9"/><path d="M12 6.5c.8-.8.8-1.7 0-3-.8 1.3-.8 2.2 0 3z"/></svg></div>
-          <h3>Bakery Website</h3>
-          <p>Website for a cake and bakery business, showcasing cakes and baked goods.</p>
-        </div>
+        <a class="card client span-3 reveal tilt" href="https://baking-e-commerce.netlify.app/" target="_blank" rel="noopener">
+          <div class="card-head">
+            <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 21h16"/><path d="M5 21v-6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v6"/><path d="M5 16.5c1.2 1 2.3 1 3.5 0s2.3-1 3.5 0 2.3 1 3.5 0 2.3-1 3.5 0"/><path d="M12 13V9"/><path d="M12 6.5c.8-.8.8-1.7 0-3-.8 1.3-.8 2.2 0 3z"/></svg></div>
+            <span class="go">→</span>
+          </div>
+          <h3>Baking E-Commerce Website</h3>
+          <div class="repo">baking-e-commerce.netlify.app</div>
+          <p>Online cake and bakery shop with product browsing, responsive layouts and a customer-friendly shopping flow.</p>
+        </a>
       </div>
     </section>
 
     <section id="integrations">
-      <div class="eyebrow reveal">03 — INTEGRATIONS</div>
+      <div class="eyebrow reveal">04 — INTEGRATIONS</div>
       <h2 class="reveal">Connected to <span class="soft">the real world.</span></h2>
       <div class="integ-grid">
         <div class="card integ reveal tilt">
@@ -519,17 +588,17 @@
     </section>
 
     <section id="skills">
-      <div class="eyebrow reveal">04 — TOOLBOX</div>
+      <div class="eyebrow reveal">05 — TOOLBOX</div>
       <h2 class="reveal">What I <span class="soft">work with.</span></h2>
       <div class="marquee reveal" aria-hidden="true">
       <div class="marquee-track" id="marquee">
-        <span>TypeScript</span><span>Node.js</span><span>React</span><span>React Native</span><span>PostgreSQL</span><span>Express</span><span>NestJS</span><span>Prisma</span><span>AI Agents</span><span>RAG</span><span>Ollama</span><span>FFmpeg</span><span>Tailwind</span><span>IoT</span><span>BLE</span><span>Google Maps</span><span>SSO</span>
+        <span>React</span><span>React Native</span><span>TypeScript</span><span>JavaScript</span><span>Angular</span><span>Ionic</span><span>Node.js</span><span>NestJS</span><span>PostgreSQL</span><span>AI Agents</span><span>RAG</span><span>Bootstrap</span><span>Tailwind</span><span>IoT</span><span>Bluetooth</span><span>Google Maps</span><span>SSO</span><span>GitLab CI/CD</span>
         </div>
       </div>
       <div class="skills">
         <div class="card skill reveal tilt">
           <div class="icon"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></div>
-          <h4>Languages &amp; tools</h4><p>TypeScript, JavaScript, SQL · Git, Railway, FFmpeg, Playwright</p>
+          <h4>Languages &amp; tools</h4><p>TypeScript, JavaScript, SQL · Git, GitHub, GitLab CI/CD, Playwright</p>
         </div>
         <div class="card skill reveal tilt">
           <div class="icon"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></div>
@@ -537,7 +606,7 @@
         </div>
         <div class="card skill reveal tilt">
           <div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v5"/></svg></div>
-          <h4>Web</h4><p>React, Vite, Tailwind, Bootstrap</p>
+          <h4>Web</h4><p>React, Angular, Ionic, Vite · Bootstrap, Tailwind, Angular Material, RSuite · charts &amp; data export</p>
         </div>
         <div class="card skill reveal tilt">
           <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 12h4"/></svg></div>
@@ -545,11 +614,11 @@
         </div>
         <div class="card skill reveal tilt">
           <div class="icon"><svg viewBox="0 0 24 24"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/><path d="M2 9a14 14 0 0 1 20 0" opacity=".5"/></svg></div>
-          <h4>IoT</h4><p>Device data platforms, telemetry, geofencing, BLE / Wi-Fi / USB</p>
+          <h4>IoT</h4><p>Device data platforms, telemetry, geofencing, Bluetooth / Wi-Fi / serial</p>
         </div>
         <div class="card skill reveal tilt">
           <div class="icon"><svg viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></div>
-          <h4>Mobile</h4><p>React Native apps for iOS and Android, including device connectivity</p>
+          <h4>Mobile</h4><p>React Native for iOS and Android: custom native modules, push notifications, media and device connectivity</p>
         </div>
       </div>
     </section>
@@ -557,22 +626,24 @@
     <section id="about">
       <div class="about">
         <div>
-          <div class="eyebrow reveal">05 — ABOUT</div>
+          <div class="eyebrow reveal">06 — ABOUT</div>
           <h2 class="reveal">Software that <span class="grad-text">does real work.</span></h2>
         </div>
         <div>
-          <p class="reveal">I like building software that works <strong>end to end, not just as a demo</strong>. Lately that means AI agents that call tools, check their own results and recover from errors.</p>
-          <p class="reveal">Day to day I work on backend APIs and data platforms, and I care about correctness: <strong>database-enforced rules, concurrency-safe writes</strong>, and tests that try the forbidden thing.</p>
+          <p class="reveal">For <strong>6+ years</strong> I've built React and React Native apps, most recently as a <strong>team lead</strong> — planning the work, splitting it across the team and taking the hard features myself, from requirements through deployment and post-launch support.</p>
+          <p class="reveal">A lot of that work is IoT: apps that talk to tractors, gensets and engines over <strong>Wi-Fi, Bluetooth and serial</strong>. I also build Node.js backend APIs, where I care about correctness: database-enforced rules and concurrency-safe writes.</p>
+          <p class="reveal">Lately I'm building <strong>AI agents</strong> that call tools, check their own results and recover from errors.</p>
         </div>
       </div>
     </section>
 
     <div class="contact reveal" id="contact">
-      <div class="eyebrow">06 — CONTACT</div>
+      <div class="eyebrow">07 — CONTACT</div>
       <h2>Let's build something <span class="grad-text">together.</span></h2>
-      <p>Open to freelance projects and full-time roles.</p>
+      <p>Open to freelance projects and full-time roles. Based in Bangalore, India.</p>
       <div class="cta">
-        <a class="btn primary magnetic" href="https://github.com/prem-trd" target="_blank" rel="noopener">Find me on GitHub <span class="arr">↗</span></a>
+        <a class="btn primary magnetic" href="mailto:kodamanchillipremchand@gmail.com">kodamanchillipremchand@gmail.com <span class="arr">↗</span></a>
+        <a class="btn magnetic" href="https://github.com/prem-trd" target="_blank" rel="noopener">GitHub <span class="arr">↗</span></a>
       </div>
     </div>
   </div>
@@ -606,7 +677,7 @@
   }
 
   // Typewriter roles
-  const roles = ['Full-stack developer', 'AI agent builder', 'React Native developer', 'Node.js & TypeScript', 'IoT · BLE · Wi-Fi · USB', 'Payments, SMS & SSO integrations'];
+  const roles = ['React JS developer', 'React Native developer', 'Team lead', 'IoT · Bluetooth · Wi-Fi · Serial', 'Node.js backends', 'AI agent builder'];
   const typed = document.getElementById('typed');
   if (reduce) { typed.textContent = roles[0]; }
   else {
